@@ -1,6 +1,6 @@
 # Whip for Claude Code
 
-Whip adds a **Whip** button above the Claude Code prompt. It plays a short whip-crack animation and sound, asks for a concise status report without changing the current task, and—while Claude is working—queues a request to stop over-analysing and finish.
+Whip adds a **Whip** button above the Claude Code prompt. It plays a short whip-crack animation (an SVG whip in Desktop, VS Code and mobile; text frames in the terminal) and sound, asks for a concise status report without changing the current task, and—while Claude is working—queues a request to stop over-analysing and finish.
 
 The status question uses the same side-conversation mechanism as `/btw`. It does not interrupt a running tool. Each status request is a separate model request and may use tokens.
 
@@ -25,6 +25,17 @@ claude plugin install whip --marketplace henrykbrzoska/claude-whip
 A plugin installed at user scope from a terminal also loads in local Claude Desktop Code sessions. In Desktop you can instead click **+** next to the prompt, choose **Plugins → Add marketplace**, enter `henrykbrzoska/claude-whip`, and then choose **Add plugin** for `whip`.
 
 Start a new local Code session after installation. The button is intended for the desktop Code interface; sound and animation depend on host support.
+
+## Update
+
+From a shell:
+
+```sh
+claude plugin marketplace update claude-whip
+claude plugin update whip@claude-whip
+```
+
+Then start a new session (terminal or Desktop Code) to load the new version.
 
 ## Use
 

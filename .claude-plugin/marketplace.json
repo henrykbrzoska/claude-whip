@@ -1,0 +1,14 @@
+{
+  "name": "claude-whip",
+  "description": "Plugins that add playful, useful controls to Claude Code",
+  "owner": {
+    "name": "henrykbrzoska"
+  },
+  "plugins": [
+    {
+      "name": "whip",
+      "source": "./",
+      "description": "A Whip button with a side-question status report and a nudge to finish the current task"
+    }
+  ]
+}

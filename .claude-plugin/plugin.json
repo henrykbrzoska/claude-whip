@@ -1,0 +1,13 @@
+{
+  "name": "whip",
+  "version": "0.1.0",
+  "description": "A Whip button with a /btw-style status report and a nudge to finish the current task",
+  "author": {
+    "name": "henrykbrzoska",
+    "url": "https://github.com/henrykbrzoska"
+  },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/henrykbrzoska/claude-whip",
+  "types": "./types/index.d.ts"
+}
